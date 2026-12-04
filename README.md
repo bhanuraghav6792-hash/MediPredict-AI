@@ -1,5 +1,15 @@
 # MediPredict AI
 
+## 🚀 Live Application
+[Open MediPredict AI](https://medicalprediction-ai.streamlit.app/)
+
+## 💻 GitHub Repository
+[View Source Code]()
+
+
+
+# MediPredict AI
+
 ## Early Disease Risk Prediction System
 
 MediPredict AI is an educational machine learning project.
