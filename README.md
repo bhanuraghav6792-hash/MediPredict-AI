@@ -4,7 +4,7 @@
 [Open MediPredict AI](https://medicalprediction-ai.streamlit.app/)
 
 ## 💻 GitHub Repository
-[View Source Code]()
+[View Source Code](https://github.com/bhanuraghav6792-hash/MediPredict-AI)
 
 
 
